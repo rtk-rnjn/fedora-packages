@@ -1,0 +1,31 @@
+name: Update scrcpy
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    container: fedora:latest
+    steps:
+      - run: dnf install -y copr-cli jq git
+      - uses: actions/checkout@v4
+      - name: Check and build
+        env:
+          COPR_CONFIG: ${{ secrets.COPR_CONFIG }}
+        run: |
+          mkdir -p ~/.config
+          printf '%s\n' "$COPR_CONFIG" > ~/.config/copr
+          bash update.sh
+      - name: Save the new version
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update scrcpy"
+          git push
