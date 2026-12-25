@@ -1,7 +1,5 @@
 name: Update packages
 on:
-  push:
-    branches: [main]
   schedule:
     - cron: "30 11 * * *"
   workflow_dispatch:
@@ -17,7 +15,7 @@ jobs:
       fail-fast: false
       max-parallel: 1
       matrix:
-        package: [scrcpy, lazygit, lazydocker]
+        package: [scrcpy, lazygit, lazydocker, xh]
     name: ${{ matrix.package }}
     steps:
       - run: dnf install -y copr-cli jq git
@@ -35,11 +33,8 @@ jobs:
           printf '%s\n' "$COPR_CONFIG" > ~/.config/copr
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           # A push that touches this package rebuilds it, even at the same version
-          if [ "$GITHUB_EVENT_NAME" = push ] && ! git diff --quiet "$BEFORE" "$GITHUB_SHA" -- "$PACKAGE/"; then
-            copr-cli build "$PACKAGE" "$PACKAGE/$PACKAGE.spec"
-          else
-            bash "$PACKAGE/update.sh"
-          fi
+          bash "$PACKAGE/update.sh"
+
       - name: Save the new version
         env:
           PACKAGE: ${{ matrix.package }}

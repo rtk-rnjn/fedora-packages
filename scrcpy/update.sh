@@ -18,4 +18,4 @@ sed -i -e "s/^Version:.*/Version:        $ver/" \
        -e "s/^Release:.*/Release:        1%{?dist}/" \
        -e "s/[0-9a-f]\{64\}  %{SOURCE1}/$sha  %{SOURCE1}/" "$spec"
 
-copr-cli build scrcpy "$spec"
+copr-cli build --nowait scrcpy "$spec"

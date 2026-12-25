@@ -10,6 +10,7 @@ Not affiliated with or endorsed by the upstream projects or Fedora.
 | [scrcpy](#scrcpy) | 44, 45, Rawhide | x86_64, aarch64 | [rtk-rnjn/scrcpy](https://copr.fedorainfracloud.org/coprs/rtk-rnjn/scrcpy/) | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | Apache-2.0 |
 | [lazygit](#lazygit) | 44, 45, Rawhide | x86_64, aarch64 | [rtk-rnjn/lazygit](https://copr.fedorainfracloud.org/coprs/rtk-rnjn/lazygit/) | [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) | MIT |
 | [lazydocker](#lazydocker) | 44, 45, Rawhide | x86_64, aarch64 | [rtk-rnjn/lazydocker](https://copr.fedorainfracloud.org/coprs/rtk-rnjn/lazydocker/) | [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) | MIT |
+| [xh](#xh) | 44, 45, Rawhide | x86_64, aarch64 | [rtk-rnjn/xh](https://copr.fedorainfracloud.org/coprs/rtk-rnjn/xh/) | [ducaale/xh](https://github.com/ducaale/xh) | MIT |
 
 ## Install
 
@@ -38,6 +39,15 @@ Terminal UI for Docker. Needs access to a running Docker daemon.
 ```bash
 sudo dnf copr enable rtk-rnjn/lazydocker
 sudo dnf install lazydocker
+```
+
+### xh
+
+Friendly and fast tool for sending HTTP requests.
+
+```bash
+sudo dnf copr enable rtk-rnjn/xh
+sudo dnf install xh
 ```
 
 ## Issues

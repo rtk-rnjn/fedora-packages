@@ -15,4 +15,4 @@ fi
 sed -i -e "s/^Version:.*/Version:        $ver/" \
        -e "s/^Release:.*/Release:        1%{?dist}/" "$spec"
  
-copr-cli build "$name" "$spec"
+copr-cli build --nowait "$name" "$spec"
