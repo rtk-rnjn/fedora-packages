@@ -11,6 +11,7 @@ Not affiliated with or endorsed by the upstream projects or Fedora.
 | [lazygit](#lazygit) | 44, 45, Rawhide | x86_64, aarch64 | [rtk-rnjn/lazygit](https://copr.fedorainfracloud.org/coprs/rtk-rnjn/lazygit/) | [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) | MIT |
 | [lazydocker](#lazydocker) | 44, 45, Rawhide | x86_64, aarch64 | [rtk-rnjn/lazydocker](https://copr.fedorainfracloud.org/coprs/rtk-rnjn/lazydocker/) | [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) | MIT |
 | [xh](#xh) | 44, 45, Rawhide | x86_64, aarch64 | [rtk-rnjn/xh](https://copr.fedorainfracloud.org/coprs/rtk-rnjn/xh/) | [ducaale/xh](https://github.com/ducaale/xh) | MIT |
+| [scc](#scc) | 44, 45, Rawhide | x86_64, aarch64 | [rtk-rnjn/scc](https://copr.fedorainfracloud.org/coprs/rtk-rnjn/scc/) | [boyter/scc](https://github.com/boyter/scc) | MIT |
 
 ## Install
 
@@ -48,6 +49,15 @@ Friendly and fast tool for sending HTTP requests.
 ```bash
 sudo dnf copr enable rtk-rnjn/xh
 sudo dnf install xh
+```
+
+### scc
+
+Count lines of code and estimate complexity.
+
+```bash
+sudo dnf copr enable rtk-rnjn/scc
+sudo dnf install scc
 ```
 
 ## Issues

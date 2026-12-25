@@ -15,7 +15,7 @@ jobs:
       fail-fast: false
       max-parallel: 1
       matrix:
-        package: [scrcpy, lazygit, lazydocker, xh]
+        package: [scrcpy, lazygit, lazydocker, xh, scc]
     name: ${{ matrix.package }}
     steps:
       - run: dnf install -y copr-cli jq git
