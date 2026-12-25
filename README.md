@@ -8,6 +8,8 @@ Not affiliated with or endorsed by the upstream projects or Fedora.
 | Package | Fedora | Arch | COPR | Upstream | Upstream license |
 |---------|--------|------|------|----------|------------------|
 | [scrcpy](#scrcpy) | 44, 45, Rawhide | x86_64, aarch64 | [rtk-rnjn/scrcpy](https://copr.fedorainfracloud.org/coprs/rtk-rnjn/scrcpy/) | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | Apache-2.0 |
+| [lazygit](#lazygit) | 44, 45, Rawhide | x86_64, aarch64 | [rtk-rnjn/lazygit](https://copr.fedorainfracloud.org/coprs/rtk-rnjn/lazygit/) | [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) | MIT |
+| [lazydocker](#lazydocker) | 44, 45, Rawhide | x86_64, aarch64 | [rtk-rnjn/lazydocker](https://copr.fedorainfracloud.org/coprs/rtk-rnjn/lazydocker/) | [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) | MIT |
 
 ## Install
 
@@ -18,6 +20,24 @@ Display and control your Android device.
 ```bash
 sudo dnf copr enable rtk-rnjn/scrcpy
 sudo dnf install scrcpy
+```
+
+### lazygit
+
+Terminal UI for git.
+
+```bash
+sudo dnf copr enable rtk-rnjn/lazygit
+sudo dnf install lazygit
+```
+
+### lazydocker
+
+Terminal UI for Docker. Needs access to a running Docker daemon.
+
+```bash
+sudo dnf copr enable rtk-rnjn/lazydocker
+sudo dnf install lazydocker
 ```
 
 ## Issues

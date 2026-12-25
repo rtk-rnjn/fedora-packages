@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 set -euo pipefail
-spec=scrcpy.spec
+spec=scrcpy/scrcpy.spec
 
 tag=$(curl -fsSL https://api.github.com/repos/Genymobile/scrcpy/releases/latest | jq -r .tag_name)
 ver=${tag#v}
